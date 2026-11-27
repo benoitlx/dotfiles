@@ -24,3 +24,8 @@ select = "underline"
 
 [keys.normal]
 "C-p" = ':lsp-workspace-command tinymist.pinMain "%sh{realpath %{buffer_name}}"'
+"i" = [":sh ibus engine xkb:fr::fra", "insert_mode"]
+"S-i" = [":sh ibus engine mozc-jp", "insert_mode"]
+
+[keys.insert]
+"esc" = [":sh ibus engine xkb:fr::fra", "normal_mode"]
