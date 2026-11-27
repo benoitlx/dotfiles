@@ -48,6 +48,11 @@
       "state": "muted",
       "urgency": "Low",
       "app-name": "Spotify"
+    },
+    "ibus-wayland-warning": {
+      "state": "ignored",
+      "summary": "IBus Notification",
+      "body": ".*QT_IM_MODULE and GTK_IM_MODULE.*"
     }
   },
   "widgets": [
