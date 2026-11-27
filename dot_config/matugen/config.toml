@@ -40,10 +40,6 @@ input_path = './templates/swaync_style.css'
 output_path = '~/.config/swaync/style.css'
 post_hook = "swaync-client -rs"
 
-[templates.anyrun]
-input_path = './templates/matugen-anyrun.css'
-output_path = '~/.config/anyrun/style.css'
-
 # Firefox (pywalfox reads ~/.cache/wal/colors.json)
 [templates.pywalfox]
 input_path = './templates/pywalfox-colors.json'

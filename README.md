@@ -30,7 +30,6 @@ Below are the managed softwares:
 | zsh config | not maintained |
 | swaync | maintained |
 | rio | may be maintained |
-| anyrun | may be maintained |
 
 This repository also include some usefull scipts (and other not so usefull) in [`bin/`](./bin) !
 
